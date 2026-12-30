@@ -17,4 +17,4 @@ jobs:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 2
-      - uses: SilinMykola/magento-impact-graph@v0.3.0
+      - uses: SilinMykola/magento-impact-graph@trial-comment
